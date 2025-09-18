@@ -1,0 +1,75 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    background-image: url(/img/backgraund-imege.png);
+    background-repeat: no-repeat;
+    background-repeat: repeat-x;
+    background-size: cover;
+    background-color: rgba(170, 221, 221, 0.552);
+    animation: bacgraund 4s linear infinite;
+    display: flex;
+    position: relative;
+}
+
+.box img{
+    width: 260px;
+    height: 120px;
+    position: absolute;
+    top: 510px;
+    right: 650px;
+    animation: car 1s infinite linear normal;
+}
+
+.box-two #Shina-one{
+    top: 573px;
+    right: 839px;
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    animation: Shina-one 1s linear infinite;
+}
+
+.box-two #Shina-two{
+    top: 573px;
+    right: 679px;
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    animation: Shina-two 1s linear infinite;
+}
+
+@keyframes Shina-one{
+    100%{
+        rotate: 360deg;
+    }
+}
+
+@keyframes Shina-two{
+    100%{
+        rotate: 360deg;
+    }
+}
+
+
+
+@keyframes bacgraund{
+    100%{
+        background-position: -1000px;
+    }
+}
+@keyframes car{
+    0%{
+        transform: translateY(-2px);
+    }
+    50%{
+        transform: translateY(2px);
+    }
+    100%{
+        transform: translateY(-2px);
+    }
+}
